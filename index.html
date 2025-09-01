@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Codetopia Forms</title>
+    </head>
+    
+    <body>
+        <header>
+          <h1>🎓Codetopia Community Student Registration Form</h1>
+          <b>Welcome to Codetopia Community!</b>Please fill out this registration form to enroll in our web development courses.
+          <hr>
+        </header>
+        <form>
+            <fieldset>
+                <legend>Personal information</legend>
+                    <label for="fname" >
+                        First Name *<br>
+                      <input type="text" required id='fname' placeholder="Enter your first name" name="fname"><br><br>
+                    </label>
+                    <label for="lname"  >
+                        Last Name*<br>
+                        <input type="text" required id="lname" name="lname" placeholder="Enter your last name"><br><br>
+                    </label>
+                    <label for="Email" name="Email">
+                        Email*<br>
+                        <input type="email" requred id="Email" placeholder="your@example.com"><br><br>
+                    </label>
+                    <label for="PNumber">
+                        Phone Number<br>
+                        <input type="tel" id="PNumber" placeholder="123-456-7890"><br>
+                        Format: 123-456-7890<br><br>
+                    </label>
+                    <label for="'DOB">
+                        Date of Birth*<br>
+                        <input type="date" id="DOB"><br><br>
+                    </label>
+                    <label for="age">
+                        Age:<br>
+                        <input type="number" id="age" placeholder="age"><br><br>
+            
+                    </label>
+                    <label for="r-gender">
+                        Gender:<br>
+                        <input type="radio" name="gender" value="male" id="r-gender">
+                         Male<br>
+                         <input type="radio" name="gender" value="female" id="r-gender">
+                         Female<br>
+                         <input type="radio" name="gender" value="other" id="r-gender">
+                         Other<br>
+                         <input type="radio" name="gender" value="prefer-not-to-say" id="r-gender">
+                         Prefer not to say
+                    </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Address Information</legend>
+                            <label for="Address">
+                                Street Adress*<br>
+                                <input type="text" required id="Address"><br><br>
+                            </label>
+                            <label for="city">
+                                City*<br>
+                                <input type="text" id="city"><br><br>
+                            </label>
+                            <label for="province">
+                                State/Province<br>
+                                <select id="province" name="province">
+                                    <option value="select">--Select Province--</option>
+                                    <option value="NY">New York</option>
+                                    <option value="Accra">Accra</option>
+                                    <option value="berlin">Berlin</option>
+                                    <option value="london">London</option>
+                                </select><br><br>
+                            </label>
+                            <label for="postal code">
+                              ZIP/Postal Code<br>
+                              <input placeholder="12345 or 12345-6789 " type="number" id="postal code" name="postal code"><br><br>
+                            </label>
+                            <label for="country">
+                                <select name="country" id="country">
+                                    <option value="Ghana">Ghana</option>
+                                    <option value="Nigeria">Nigeria</option>
+                                    <option value="Germany">Germany</option>
+                                </select>
+
+                            </label><br><br>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Educational Background</legend>                       
+                        <label for="Educational Background">
+                             Highest Education*<br>
+                            <select required id="Educational Background" name="Educaion Background">
+                                <option value="select level">--Select Educaion Level--</option>
+                                <option value="SHS">Senior High School</option>
+                                <option value = "degree">Degree</option>
+                                <option value="masters">Masters</option>
+                                <option value="phd">PhD</option>
+                            </select><br><br>                           
+                        </label>
+                         <label for="field of study">
+                             Highest Education*<br>
+                            <select required id="field of study" name="Educaion Background">
+                                <option value="select field">eg., Computer Science</option>
+                                <option value="CS">Computer Science</option>
+                                <option value = "IT">Information Technology</option>
+                                <option value="Business">Business</option>
+                                <option value="HR">Human Resource Management</option>
+                            </select><br><br>                           
+                        </label>
+                        <label for="G-year">
+                            Graduation Year<br>
+                            <input type="number" id="G-year" name="G-year" placeholder="2026"><br><br>
+
+                        </label>
+                        <label for="school">
+                            School/University Name<br>
+                            <input type="text" placeholder="Enter your school" name="school">
+                        </label><br><br>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>💻Programming Experience</legend>
+                        <label for="Experience">
+                            <b>Current Programming Experience Level*</b><br>
+                            <input type="radio" value="A-Beginner" id="Experience">Absolute Beginner<br>
+                            <input type="radio" value="S-Experience" id="Experience">Some Experience(Tried tutorials, basic projects)<br>
+                            <input type="radio" value="Built project" id="Experience">Intermediate(Built several projects)<br>
+                            <input type="radio" value="Advanced" id="Experience">Advanced(Professional experience)<br><b></b>
+                        </label>
+                        <label for="PL">
+                           <b> Programming Languages You Know(Check all that apply)</b>
+                            <input type="checkbox" value="HTML" id="PL" name="PL">HTML<br>
+                            <input type="checkbox" value="CSS" id="PL" name="PL">CSS<br>
+                            <input type="checkbox" value="JavaScript" id="PL" name="PL">JavaScript<br>
+                            <input type="checkbox" value="Python" id="PL" name="PL">Python<br>
+                            <input type="checkbox" value="Java" id="PL" name="PL">Java<br>
+                            <input type="checkbox" value="C#" id="PL" name="PL">C#<br>
+                            <input type="checkbox" value="PHP" id="PL" name="PL">PHP<br>
+                            <input type="checkbox" value="none" id="PL" name="PL">None of the above<br><br>
+
+                        </label>
+                        <label for="coding years">
+                            How mnay years have you been coding<br>
+                            <input type="range" min="0" max="30" id="coding years" name="coding years"><br>
+                            <b>Years: 0</b>
+                        </label>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Course Selection</legend>
+                        <label for="course">
+                            Primary Course Interest*<br>
+                            <select name="course" id="course" required>
+                                <option value="select">--Select Your Main Course--</option>
+                                <option value="Python">Python</option>
+                                <option value="C#">C#</option>
+                            </select><br><br>
+                        </label>
+                        <label for="schedule">
+                            <b>Preferred Learning Schedule:</b><br>
+                            <input type="radio" value="wkdays" name="schedule" id ='schedule'>Weekdays (Monday-Friday)<br>
+                             <input type="radio" value="wkends" name="schedule" id ='schedule'>Weekends (Saturday-Sunday)<br>
+                              <input type="radio" value="evenings" name="schedule" id ='schedule'>Evenings (After 6PM)<br>
+                               <input type="radio" value="flexible" name="schedule" id ='schedule'>Flexible Schedule<br><br>
+                        </label>
+                        <lable for="date">
+                            <b>Preferred Start Date</b><br>
+                            <input type="date" value='date' id='date'><br><br>
+                        </lable>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>🎯Goals & Motivation</legend>
+                        <label for="goals">
+                            What are you career goals*<br>
+                            <textarea id="goals" name="goals" required placeholder="Tell us about your career aspirations, what you hope to achieve, and how Programming fits into your goals...
+                            (50-500 characters)" min="50" max="500"></textarea><br>
+                            Minimum 50 character, Maximum 500 characters<br><br>
+                        </label>
+                        <label for="motivation">
+                            What motivates your learning*<br>
+                            <textarea id="motivation" name="motivation" required placeholder="Share what drives your interest in Technology ad programming"></textarea><br>
+                            Minimum 50 character, Maximum 500 characters<br><br>
+                        </label>
+                        <label for="studing hours">
+                            How many hours per week can you commit to studying?
+                            <input type="number" placeholder="Selct number of hours"><br><br>
+                        </label>
+                        <label for="learning style">
+                            <b>Learning Style Preferences (Check all that apply):</b><br>
+                            <input type="checkbox" value="VT" name="learning style" id="learning style">Video <br>
+                            <input type="checkbox" value="Hands on" name="learning style" id="learning style">Hands-on projects<br>
+                            <input type="checkbox" value="Reading Docs" name="learning style" id="learning style">Reading Documentations<br>
+                            <input type="checkbox" value="GD" name="learning style" id="learning style">Group Discussions<br>
+                            <input type="checkbox" value="1V1" name="learning style" id="learning style">One-on-one Mentoring<br><br>
+                        </label>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>💻Technical Information</legend>
+                        <label for="OS">
+                            Operating System<br>
+                            <select name="OS" id="OS">
+                                    <option value="OS">--Select OS--</option>
+                                    <option value="ubuntu">Linux Ubuntu</option>
+                                    <option value="windows">Windows</option>
+                                    <option value="MacOS">MacOS</option><br><br>
+                            </select><br><br>
+
+                        </label>
+                        <label for="IC Speed">
+                            Internet Connection Speed<br>
+                            <select name="IC Speed" id="IC Speed">
+                                <option value="select speed">--Select speed--</option>
+                                <option value="150mbps">150mbps</option>
+                                <option value="200mbps">200mbps</option>
+                            </select><br><br>
+                        </label>
+                        <label for="access">
+                            <b>Do you have access to:</b><br>
+                            <input type="checkbox" value="computer" id="access" name="access">Desktop/Laptop Computer<br>
+                            <input type="checkbox" value="Webcam" id="access" name="access">Webcam<br>
+                            <input type="checkbox" value="Microphone" id="access" name="access">Microphone<br>
+                            <input type="checkbox" value="Quiet Study Space" id="access" name="access">Quiet Study Space<br>
+                        </label>
+                    </fieldset>
+
+                    <Fieldset>
+                        <legend>📄Additional Information</legend>
+                        <Label for="resume">
+                              Upload Resume(Optional)<br>
+                              <input type="file" id="resume"><br>
+                              Accepted formats: PDF, DOC, DOCX<br><br>
+                        </Label>
+                        <label for="portfolio">
+                            Portfolio Website URL<br>
+                            <input type="text" id="portfolio" placeholder="https://yourportfolio.com"><br><br>
+                        </label>
+                        <label for="github">
+                            Gitbub Profile URL<br>
+                            <input type="text" id="github" placeholder="https://github.com.yourusername"><br><br>
+                        </label>
+                        <label for="linkedln">
+                            Linkedln Profile<br>
+                            <input type="text" id="linkedln" placeholder="https://linkedln.com/in/yourusername"><br><br>
+                        </label>
+                        <label for="source">
+                            <select name="source" id="source">
+                                <option value="select-source">--Select Source</option>
+                                <option value="radio">Radio</option>
+                                <option value="SM">Social Media</option>
+                            </select><br><br>                            
+                        </label>
+                        <label for="additional comment">
+                            Additional Comments or Questions<br>
+                            <textarea name="additional comment" id="additinal comment" placeholder="Any addtional information, special requirements, or questions you'd like to share...">
+                            </textarea><br><br>
+                        </label>
+                        <label for="emergency-contact name">
+                            Emergency Contact Name<br>
+                            <input type="text" id="emergency-contact name" placeholder="Full name of emergency contact"><br><br>
+                        </label>
+                        <label for="emergency-contact">
+                            Emergency Contact Number<br>
+                            <input type="tel" id="emergency-contact" placeholder="Emergency contact phone number"><br><br>
+                        </label>
+                    </Fieldset>
+
+                    <fieldset>
+                        <legend>✅Agreement & Terms</legend>
+                        <label for="terms">
+                            <b>Please read and agree to the following:</b><br>
+                            <input type="checkbox" name="terms" id="terms" value="accurate">I certify that all information provided are accurate and complete<br>
+                            <input type="checkbox" name="terms" id="terms" value="T&C">I agree to the Terms and Conditions<br>
+                            <input type="checkbox" name="terms" id="terms" value="privacy">I agree to Privacy Policy<br>
+                            <input type="checkbox" name="terms" id="terms" value="promotional">I agree to recieve course updates and promotional emails<br>
+                            <input type="checkbox" name="terms" id="terms" value="consent">I consent to sharing my success story and projects for marketing<br><br>
+                        </label>
+                        <label for="signature">
+                            Digital Signature(Type your full name)*<br>
+                            <input type="text" id="signature" required placeholder="Type your full legal name"><br><br>
+                        </label>
+                        <label for="date">
+                            Date<br>
+                            <input type="date" id="date"><br><br>
+                        </label>
+                       
+                    </fieldset>
+                    <br>
+                    <button>🎓Submit Registration</button>
+                    <button>🔄Reset Form</button>
+                    <button>💾Save as Draft</button>
+
+                    <fieldset>
+                        <legend>☎Need Help?</legend>
+                        <b>Contact Codetopia Community Support:</b>
+                        Email:<a href="mailto:support@eodetopiacomunity.com">support@eodetopiacomunity.com</a><br>
+                        Phone: +233-555-123-4567<br>
+                        Hours: Monday, Wednesday, Friday 9PM - 11PM GMT<br><br>
+
+                        <b>Campus Locations:</b><br>
+                            Dr. Forgo's Office
+                        
+                    </fieldset><br>
+        </form>
+        <footer>
+            <em>&copy2024 Codetopia Community, All rights reserved <a href="#terms">| Privacy Policy | Terms of Service | Accessibility</a></em>
+        </footer>
+
+    </body>
+</html>
